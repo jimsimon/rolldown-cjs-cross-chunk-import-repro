@@ -1,7 +1,7 @@
 {
-  "name": "rolldown-cjs-cross-chunk-import-repro",
+  "name": "rolldown-cjs-import-name-collision-repro",
   "version": "1.0.0",
-  "description": "Minimal reproduction for a Rolldown cross-chunk import collision in CommonJS-wrapped ESM.",
+  "description": "Minimal reproduction for a Rolldown import binding collision in CommonJS-wrapped ESM.",
   "type": "module",
   "private": false,
   "scripts": {

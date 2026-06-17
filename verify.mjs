@@ -8,8 +8,12 @@ const importLines = entryCode.split("\n").filter((line) => line.startsWith("impo
 const hasBrokenReference = entryCode.includes("sharedValue.EventMatch");
 
 console.log("\nGenerated imports:");
-for (const line of importLines) {
-  console.log(line);
+if (importLines.length === 0) {
+  console.log("(none)");
+} else {
+  for (const line of importLines) {
+    console.log(line);
+  }
 }
 
 if (!hasBrokenReference) {

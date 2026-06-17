@@ -3,7 +3,6 @@ import { mkdir, rm, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 
 const input = fileURLToPath(new URL("./src/entry.js", import.meta.url));
-const dependency = fileURLToPath(new URL("./src/dependency.js", import.meta.url));
 const outDir = fileURLToPath(new URL("./dist/", import.meta.url));
 
 await rm(outDir, { force: true, recursive: true });
@@ -18,11 +17,6 @@ const { output } = await bundle.generate({
   entryFileNames: "entry.js",
   chunkFileNames: "[name].js",
   format: "esm",
-  manualChunks(id) {
-    if (id === dependency) {
-      return "dependency";
-    }
-  },
 });
 
 await mkdir(outDir, { recursive: true });
