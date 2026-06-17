@@ -1,0 +1,14 @@
+{
+  "name": "rolldown-cjs-cross-chunk-import-repro",
+  "version": "1.0.0",
+  "description": "Minimal reproduction for a Rolldown cross-chunk import collision in CommonJS-wrapped ESM.",
+  "type": "module",
+  "private": false,
+  "scripts": {
+    "build": "node build.mjs",
+    "verify": "node verify.mjs"
+  },
+  "devDependencies": {
+    "rolldown": "1.1.1"
+  }
+}
